@@ -392,3 +392,5 @@ FileMeshData::Vertices = 0x0
 FileMeshData::VerticesEnd = 0x8
 FileMeshData::Faces = 0x30
 FileMeshData::FacesEnd = 0x38
+WorldRoot::RaycastBoundDesc = 0x8a015b0
+WorldRoot::RaycastBoundFn = 0xb0
